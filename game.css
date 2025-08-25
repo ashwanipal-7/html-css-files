@@ -1,0 +1,33 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.bg{
+    
+    height: 100vh;
+    background-image: url("./animation/background.png");
+    background-size: cover;
+    background-position: 0 0 ;
+    background-repeat: repeat-x;
+    animation: animate 10s linear infinite;
+}
+
+@-webkit-keyframes animate{
+    form{
+         background-position: 0 0;
+    }
+    to{
+        background-position: 100% 0;
+
+    }
+}
+
+
+.car img{
+    position: absolute;
+    bottom: -80px;
+    left: 50px;
+    height: 300px;
+    width: 350px;
+}

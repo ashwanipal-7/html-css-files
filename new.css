@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+}
+
+.screen-size{
+    height: 100vh;
+    background-color: aqua;
+    overflow: scroll;
+}
+
+h3{
+    margin: 0;
+    height: 100px;
+    position: sticky;
+    background-color: beige;
+}
+
+.content{
+    margin: 0 0 0 5px;
+    height: 100%;
+    background-color: brown;
+    overflow: hidden;
+}
+
+.i-content{
+    overflow: auto;
+    height: 50%;
+}

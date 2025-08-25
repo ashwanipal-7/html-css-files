@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flag{
+       width: 300px;
+       height: 200px;
+       border: 1px solid black;
+}
+
+.saffron{
+    width: 100%;
+    height: 33.3%;
+}
+.white{
+    width: 100%;
+    height: 33.3%;
+}
+.green{
+    width: 100%;
+    height: 33.3%;
+}
+
+.ashok{
+    
+    width: 62px;
+    height: 62px;
+    top: 262px;
+    left: 610px;
+    position: absolute;
+    background-image: url("ashokC.jpg");
+    background-size: cover;
+    border: none;
+    border-radius: 50%;
+
+    animation: ashokChakra 1s cubic-bezier(0.075, 0.82, 0.165, 1) 0s;
+    animation-iteration-count: infinite;
+}
+
+@-webkit-keyframes ashokChakra{
+    from{
+            transform: rotate(0deg);
+    }
+    to{
+            transform: rotate(360deg);
+    }
+}
